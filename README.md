@@ -1,2 +1,13 @@
 # Football-Database-System
-Football Club Management Database System – SQL Project
+Football Club Management Database System – MariaDB, SQL Project
+Tables:
+1.Players
+2.Coaches
+3.Teams
+4.Matches
+5.Training
+6.Player Team
+Er Diagram in this repo
+Author:
+Tony Armal
+
