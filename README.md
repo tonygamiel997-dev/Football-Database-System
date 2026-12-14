@@ -8,6 +8,10 @@ Tables:
 5.Training
 6.Player Team
 Er Diagram in this repo
+Video:
+https://youtu.be/RSiF89BxGKY
+
+
 Author:
 Tony Armal
 
